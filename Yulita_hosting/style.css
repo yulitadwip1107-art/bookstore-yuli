@@ -1,0 +1,514 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #fff8fc;
+    color: #35243f;
+}
+
+/* ================= NAVBAR ================= */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 248, 252, 0.92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #f5d9e9;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #392743;
+}
+
+.brand span,
+footer span {
+    color: #e65b9b;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: #755e7c;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #e65b9b;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: auto;
+    padding: 140px 40px 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.label,
+.section-title p,
+.logo-section > p {
+    color: #dc5596;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    margin-top: 20px;
+    font-size: clamp(60px, 9vw, 110px);
+    line-height: 0.9;
+    letter-spacing: -5px;
+    color: #35243f;
+}
+
+.hero h1 span,
+.section-title span,
+.logo-section h2 span {
+    color: #e65b9b;
+}
+
+.hero-description {
+    margin-top: 30px;
+    max-width: 500px;
+    color: #806b87;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 28px;
+    color: white;
+    background: linear-gradient(135deg, #ed72ae, #c78cdb);
+    text-decoration: none;
+    border-radius: 50px;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(230, 91, 155, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(230, 91, 155, 0.3);
+}
+
+/* ================= LOGO ================= */
+
+.hero-logo {
+    width: 440px;
+    height: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero-logo img {
+    width: 90%;
+    position: relative;
+    z-index: 2;
+}
+
+.glow {
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    background: #efa5d0;
+    filter: blur(130px);
+    opacity: 0.6;
+}
+
+/* ================= SECTION ================= */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 120px 40px;
+}
+
+.section-title h2 {
+    font-size: 55px;
+    margin-top: 15px;
+    color: #392743;
+}
+
+/* ================= ABOUT ================= */
+
+.about-box {
+    margin-top: 60px;
+    padding: 45px;
+    border: 1px solid #f1d6e7;
+    border-radius: 25px;
+    background: white;
+    box-shadow: 0 10px 35px rgba(160, 91, 139, 0.07);
+}
+
+.about-box > p {
+    color: #806b87;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.info-grid small {
+    color: #df649e;
+    letter-spacing: 2px;
+}
+
+.info-grid h3 {
+    margin-top: 10px;
+    color: #392743;
+}
+
+/* ================= PROJECTS ================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.project-grid .mood-card {
+    display: block;
+    padding: 30px;
+    background: white;
+    border: 1px solid #f2d7e8;
+    border-radius: 22px;
+    text-decoration: none;
+    color: #392743;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(160, 91, 139, 0.06);
+}
+
+.project-grid .mood-card:hover {
+    transform: translateY(-8px);
+    border-color: #e783b4;
+    box-shadow: 0 12px 30px rgba(230, 91, 155, 0.15);
+}
+
+.project-grid .mood-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.project-grid .mood-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #392743;
+}
+
+.project-grid .mood-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #806b87;
+    margin-bottom: 20px;
+}
+
+.project-grid .mood-card span {
+    display: inline-block;
+    color: #df5597;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ================= PHILOSOPHY ================= */
+
+.philosophy {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.philosophy-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 25px;
+    background: #fbe5f1;
+}
+
+.philosophy-logo img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.philosophy-item {
+    display: flex;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid #f1d9e9;
+}
+
+.philosophy-item span {
+    color: #df5597;
+    font-weight: bold;
+}
+
+.philosophy-item h3 {
+    margin-bottom: 8px;
+    color: #392743;
+}
+
+.philosophy-item p {
+    color: #806b87;
+    line-height: 1.6;
+}
+
+/* ================= FINAL LOGO ================= */
+
+.logo-section {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #fff1f8,
+        #f4eaff,
+        #fff8fc
+    );
+}
+
+.logo-section h2 {
+    font-size: 65px;
+    margin: 20px 0 40px;
+    color: #392743;
+}
+
+.logo-section img {
+    width: 350px;
+    max-width: 80%;
+}
+
+.tagline {
+    margin-top: 35px;
+    letter-spacing: 4px;
+    color: #dc5596;
+    font-size: 13px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff0f7;
+    border-top: 1px solid #f1d9e9;
+}
+
+footer h2 {
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #392743;
+}
+
+footer p {
+    margin-top: 12px;
+    color: #806b87;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+/* ================= INTRODUCTION ================= */
+
+.introduction {
+    background: #fff1f8;
+    border-top: 1px solid #f1d9e9;
+    border-bottom: 1px solid #f1d9e9;
+}
+
+.intro-content {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.intro-photo {
+    width: 350px;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-frame {
+    width: 280px;
+    height: 360px;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 3px solid #e783b4;
+    background: #fbe5f1;
+    box-shadow: 0 10px 35px rgba(230, 91, 155, 0.15);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.intro-text {
+    max-width: 650px;
+}
+
+.intro-text .hello {
+    color: #dc5596;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.intro-text h3 {
+    font-size: 42px;
+    margin: 15px 0 25px;
+    color: #392743;
+}
+
+.intro-text p {
+    color: #806b87;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.intro-text strong {
+    color: #392743;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+
+    .nav-menu {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 150px;
+    }
+
+    .hero-logo {
+        width: 320px;
+        height: 320px;
+    }
+
+    .info-grid,
+    .mood-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .philosophy {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 42px;
+    }
+
+    .intro-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .intro-photo {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .info-grid,
+    .mood-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 90px 25px;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+
+    .logo-section h2 {
+        font-size: 45px;
+    }
+}
